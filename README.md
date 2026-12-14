@@ -12,6 +12,10 @@
 ### 💡 Pro Tip
 You can use Google Gemini for free (subject to its usage limits) to brainstorm animation concepts, generate creative ideas, and get guidance on creating animations.
 
-<img width="320" height="180" alt="photo_hero_1080x1920" src="https://github.com/user-attachments/assets/a4cb1a03-9656-44d0-bfb4-36b4fda01ad8" />
+<img width="640" height="360" alt="photo_hero_1080x1920" src="https://github.com/user-attachments/assets/a4cb1a03-9656-44d0-bfb4-36b4fda01ad8" />
 
-<img width="320" height="180" alt="photo_crowd_1080x1920" src="https://github.com/user-attachments/assets/8040dd48-2928-480b-b44a-211bf7d7f5ab" />
+<img width="640" height="360" alt="photo_crowd_1080x1920" src="https://github.com/user-attachments/assets/8040dd48-2928-480b-b44a-211bf7d7f5ab" />
+
+https://github.com/user-attachments/assets/efa0afea-920a-40f5-844e-c992539d7abc
+
+
